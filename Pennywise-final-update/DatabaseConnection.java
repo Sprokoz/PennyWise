@@ -7,7 +7,7 @@ public static final String URL =
 "jdbc:mysql://localhost:3306/PennyWise";
 
 private static final String USER = "root";
-private static final String PASSWORD = "Blink143";
+private static final String PASSWORD = "YOUR_MYSQL_PASSWORD";
 
 public static Connection getConnection(){
 try {
